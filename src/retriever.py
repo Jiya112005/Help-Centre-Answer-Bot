@@ -36,7 +36,7 @@ class HybridRetriever:
         if top_score <= 0.0:
             return []
 
-        threshold = 0.35 * top_score
+        threshold = 0.20 * top_score
         candidates: list[tuple[float, int, Article]] = []
         for score, article in zip(scores, self.articles):
             s = float(score)
