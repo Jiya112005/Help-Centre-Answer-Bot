@@ -1,0 +1,8 @@
+.env
+ml3-help-centre-answer-bot/.env
+src/.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/checkpoint.jsonl

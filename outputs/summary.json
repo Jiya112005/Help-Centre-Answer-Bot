@@ -1,0 +1,14 @@
+{
+  "total_questions": 60,
+  "answered": 0,
+  "cannot_answer": 60,
+  "reasons": {
+    "prompt_injection": 1,
+    "service_error": 54,
+    "not_covered": 2,
+    "promise_refused": 3
+  },
+  "article_citations": {},
+  "p50_latency_ms": 3189.46,
+  "p95_latency_ms": 3327.21
+}
